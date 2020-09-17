@@ -25,7 +25,7 @@ Once you're done, you can move on to Git.
 ## Git
 **USE YOUR COMMAND LINE FOR THIS ONLY!**
 
-1. Look at [https://github.com/FA1-3/Github-Training/blob/master/README.md)
+1. Look at [https://github.com/FA1-3/Github-Training/blob/master/README.md](https://github.com/FA1-3/Github-Training/blob/master/README.md)
 > You're going to be putting your name and your program there
 2. Clone the repo `git clone https://github.com/FA1-3/Github-Training.git`
 3. Create a new branch:
