@@ -1,5 +1,5 @@
 # SWE Obstacle Course
-By Faizaan Christie
+This course was originally designed by Faizaan Christie!
 
 I have for you a few small challenges that shouldn't be too difficult to complete!
 
