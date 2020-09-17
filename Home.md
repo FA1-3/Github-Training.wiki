@@ -25,35 +25,34 @@ Once you're done, you can move on to Git.
 ## Git
 **USE YOUR COMMAND LINE FOR THIS ONLY!**
 
-1. Look at [https://github.com/Software-For-Love/obstacle-course/blob/master/swe-put-your-name-here.md](https://github.com/Software-For-Love/obstacle-course/blob/master/swe-put-your-name-here.md)
-> You're going to be putting your name here
-2. Clone the repo `git clone https://github.com/Software-For-Love/obstacle-course.git`
+1. Look at [https://github.com/FA1-3/Github-Training/blob/master/README.md)
+> You're going to be putting your name and your program there
+2. Clone the repo `git clone https://github.com/FA1-3/Github-Training.git`
 3. Create a new branch:
 ```bash
 git pull origin master
-git checkout -b yourname/purpose-of-branch (i.e. faiz/adding-name)
+git checkout -b yourname/purpose-of-branch (i.e. Loic/adding-name)
 git branch
 
 // your branch name should show up!
 ```
-4. Modify the file `swe-put-your-name-here.md`
+4. Modify the file `readme.md`
 5. Push to **your** branch! 
 ```bash
 git status
 git add -A
 // ^ use at your own risk
 git commit -m "my message that follows the guidelines"
-git push -u origin my-guideline-abiding-branch-nam
+git push -u origin my-guideline-abiding-branch-name
 ```
 6. Open a Pull Request from your branch to the master!
 > Read this [https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
-7. Request review from me @FaizChishtie! (Add me as a reviewer)
-> Usually you will request a review from your SWE lead developer!
+7. Request review from me @kandloic! (Add me as a reviewer)
 8. Await approval!
 > If there are any issues you'll have to refactor your work! We're all here to help with that so don't be afraid to make mistakes!
 9. Once I have approved and merged your branch, you can delete it if you'd like.
 
-Take a look at my Pull Request! [https://github.com/Software-For-Love/obstacle-course/pull/2](https://github.com/Software-For-Love/obstacle-course/pull/2)
+Take a look at my Pull Request! [https://github.com/FA1-3/Github-Training/pull/1](https://github.com/FA1-3/Github-Training/pull/1)
 
 
 This should be completed within *7 days* of you being assigned this task!
